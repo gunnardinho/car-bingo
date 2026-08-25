@@ -3,7 +3,7 @@
   "schemaVersion": 1,
   "categoryId": "animals",
   "subCategoryId": "livestock",
-  "difficulty": 3,
+  "difficulty": 4,
   "weight": 1,
   "regions": [
     "*"
@@ -12,10 +12,6 @@
   "name": {
     "en": "Horse",
     "nb": "Hest"
-  },
-  "description": {
-    "en": "A standing horse.",
-    "nb": "En hest som står."
   },
   "image": {
     "aspect": "1:1",
@@ -30,6 +26,6 @@
     "attributionRequired": false,
     "acquiredAt": "2026-08-10",
     "url": null,
-    "prompt": "A single horse, in standing side profile, centered, as a die-cut sticker illustration. Square 1:1 composition, centered with even padding on all sides. Bold, playful, minimal — chunky rounded shapes, thick clean interior lines, high contrast. Instantly recognizable at tiny sizes; simplify away fine detail. Using ONLY these colors: #C58B45, #7A5132, #16212B, plus #FFFFFF — no other colors. Wrapped in a THICK EVEN WHITE STICKER BORDER that closely follows the subject's outline. Fully TRANSPARENT background (PNG with alpha) — no scene, no ground, no cast shadow. One subject only. No text, no letters, no watermark."
+    "prompt": "Can you generate an image for me, of a single horse, in standing side profile, centered, as a clean sticker-style illustration? Use a square 1:1 composition, centered with even padding on all sides. Make it bold, playful, and minimal — with chunky rounded shapes, thick clean interior lines, and high contrast. Do NOT add any outer outline, white stroke, sticker outline, sticker border, or die-cut border around the subject. It should be instantly recognizable at tiny sizes; simplify away fine detail. Use ONLY these colors: #C58B45, #7A5132, #16212B, plus #FFFFFF — no other colors. Use a plain solid white background — no scene, no ground, no cast shadow. Include one subject only, with no text, letters, or watermark?"
   }
 }

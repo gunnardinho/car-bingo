@@ -26,7 +26,6 @@ Catalog buildFixtureCatalog() {
           regions: const ['*'],
           enabled: true,
           name: {'en': 'EN $id', 'nb': 'NB $id'},
-          description: const {},
           imageHash: id,
           imageFile: 'tiles/$id.webp',
           imageWidth: 512,

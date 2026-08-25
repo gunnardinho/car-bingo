@@ -13,10 +13,6 @@
     "en": "Lorry",
     "nb": "Lastebil"
   },
-  "description": {
-    "en": "A large truck hauling cargo.",
-    "nb": "En stor lastebil med last."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

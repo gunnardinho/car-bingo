@@ -192,7 +192,6 @@ for (const id of dirs) {
     regions: item.regions ?? ['*'],
     enabled: item.enabled,
     name: item.name,
-    description: item.description ?? {},
     image: { hash, file, format: 'webp', width: meta.width, height: meta.height },
   });
 }

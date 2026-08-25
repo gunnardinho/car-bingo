@@ -42,7 +42,6 @@ class ItemDetailPane extends ConsumerWidget {
     }
 
     final name = resolveLocalized(item.name, locale, fallbackId: item.id);
-    final desc = resolveLocalized(item.description, locale);
     final marked = game.marks.contains(selected);
     final (diffLabel, diffColor) = switch (item.tier) {
       Tier.easy => (l.difficultyEasy, tokens.difficultyEasy),
@@ -78,10 +77,6 @@ class ItemDetailPane extends ConsumerWidget {
             side: BorderSide(color: diffColor),
             visualDensity: VisualDensity.compact,
           ),
-          if (desc.isNotEmpty) ...[
-            const SizedBox(height: 12),
-            Text(desc, style: theme.textTheme.bodyLarge),
-          ],
           const SizedBox(height: 20),
           FilledButton.icon(
             onPressed: () => ref.read(gameControllerProvider.notifier).toggle(selected),

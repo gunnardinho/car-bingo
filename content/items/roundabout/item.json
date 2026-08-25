@@ -13,10 +13,6 @@
     "en": "Roundabout",
     "nb": "Rundkjøring"
   },
-  "description": {
-    "en": "Three blue arrows chasing each other in a circle.",
-    "nb": "Tre blå piler som følger hverandre i en sirkel."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

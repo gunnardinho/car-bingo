@@ -13,10 +13,6 @@
     "en": "Falling rocks",
     "nb": "Steinras"
   },
-  "description": {
-    "en": "A warning triangle with rocks tumbling down a slope.",
-    "nb": "Faretrekant med stein som raser ned en skråning."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

@@ -13,10 +13,6 @@
     "en": "Bus",
     "nb": "Buss"
   },
-  "description": {
-    "en": "A long passenger bus.",
-    "nb": "En lang passasjerbuss."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

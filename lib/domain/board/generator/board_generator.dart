@@ -93,8 +93,12 @@ BoardLayout _generateV1(BoardSpec spec, Catalog catalog) {
   return BoardLayout(size: spec.size, cellItemIds: cells, freeIndex: free);
 }
 
+// MVP: no region targeting yet. Every item is tagged '*' (import-sheet.mjs stores
+// specific regions ALONGSIDE '*'), so the whole catalog is eligible. Planned: once
+// a region can be selected, admit items whose regions contain that region OR 'misc'
+// (the catch-all), and drop the '*' scaffolding via re-import.
 bool _regionOk(Item item, BoardSpec spec) =>
-    item.regions.isEmpty || item.regions.contains('*'); // MVP: no region targeting
+    item.regions.isEmpty || item.regions.contains('*');
 
 /// Weighted pick without replacement honoring the per-category cap, with the
 /// deterministic relaxation ladder: raise the cap, then borrow any unused item.

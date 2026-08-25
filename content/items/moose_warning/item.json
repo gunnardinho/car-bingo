@@ -13,10 +13,6 @@
     "en": "Moose warning",
     "nb": "Elg"
   },
-  "description": {
-    "en": "A warning triangle with a moose silhouette.",
-    "nb": "Faretrekant med elg-silhuett."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

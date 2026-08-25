@@ -13,10 +13,6 @@
     "en": "Tractor",
     "nb": "Traktor"
   },
-  "description": {
-    "en": "A farm tractor with big rear wheels.",
-    "nb": "En traktor med store bakhjul."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

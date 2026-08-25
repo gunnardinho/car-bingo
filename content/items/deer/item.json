@@ -13,10 +13,6 @@
     "en": "Deer",
     "nb": "Rådyr"
   },
-  "description": {
-    "en": "A roe deer at the roadside.",
-    "nb": "Et rådyr ved veikanten."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

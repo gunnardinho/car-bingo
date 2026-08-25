@@ -1,0 +1,31 @@
+{
+  "id": "caravan",
+  "schemaVersion": 1,
+  "categoryId": "vehicles",
+  "subCategoryId": "recreational",
+  "difficulty": 3,
+  "weight": 1,
+  "regions": [
+    "*"
+  ],
+  "enabled": true,
+  "name": {
+    "en": "Caravan",
+    "nb": "Campingvogn"
+  },
+  "image": {
+    "aspect": "1:1",
+    "format": "webp",
+    "px": 512,
+    "master": "master.png"
+  },
+  "license": {
+    "source": "ai:openai-chatgpt-5.5",
+    "type": "proprietary",
+    "author": null,
+    "attributionRequired": false,
+    "acquiredAt": "2026-08-11",
+    "url": null,
+    "prompt": "Can you generate an image for me, of a single caravan, in side profile, centered, as a clean sticker-style illustration? Use a square 1:1 composition, centered with even padding on all sides. Make it bold, playful, and minimal — with chunky rounded shapes, thick clean interior lines, and high contrast. Do NOT add any outer outline, white stroke, sticker outline, sticker border, or die-cut border around the subject. It should be instantly recognizable at tiny sizes; simplify away fine detail. Use ONLY these colors: #2E86AB, #16212B, #E4572E, plus #FFFFFF — no other colors. Use a plain solid white background — no scene, no ground, no cast shadow. Include one subject only, with no text, letters, or watermark?"
+  }
+}

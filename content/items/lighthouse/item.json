@@ -13,10 +13,6 @@
     "en": "Lighthouse",
     "nb": "Fyr"
   },
-  "description": {
-    "en": "A striped coastal lighthouse.",
-    "nb": "Et stripete fyr ved kysten."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

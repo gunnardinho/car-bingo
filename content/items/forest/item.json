@@ -13,10 +13,6 @@
     "en": "Forest",
     "nb": "Skog"
   },
-  "description": {
-    "en": "A stand of evergreen trees.",
-    "nb": "En samling grantrær."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

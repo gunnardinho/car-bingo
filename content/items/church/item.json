@@ -13,10 +13,6 @@
     "en": "Church",
     "nb": "Kirke"
   },
-  "description": {
-    "en": "A white church with a steeple.",
-    "nb": "En hvit kirke med spir."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

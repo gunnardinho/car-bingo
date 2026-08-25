@@ -13,10 +13,6 @@
     "en": "Stop sign",
     "nb": "Stoppskilt"
   },
-  "description": {
-    "en": "A red octagon that says STOP.",
-    "nb": "Rød åttekant der det står STOPP."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",
