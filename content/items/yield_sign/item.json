@@ -13,10 +13,6 @@
     "en": "Yield sign",
     "nb": "Vikeplikt"
   },
-  "description": {
-    "en": "A downward-pointing white triangle with a red border.",
-    "nb": "Hvit trekant som peker ned, med rød kant."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

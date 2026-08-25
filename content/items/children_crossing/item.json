@@ -13,10 +13,6 @@
     "en": "Children",
     "nb": "Barn"
   },
-  "description": {
-    "en": "A warning triangle with two children walking.",
-    "nb": "Faretrekant med to barn som går."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

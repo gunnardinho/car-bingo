@@ -13,10 +13,6 @@
     "en": "Fox",
     "nb": "Rev"
   },
-  "description": {
-    "en": "A red fox with a bushy tail.",
-    "nb": "En rødrev med busten hale."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

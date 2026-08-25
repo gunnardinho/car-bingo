@@ -12,7 +12,6 @@ class Item {
   final List<String> regions;
   final bool enabled;
   final Map<String, String> name;
-  final Map<String, String> description;
   final String imageHash;
   final String imageFile; // relative to assets/catalog/, e.g. tiles/<hash>.webp
   final int imageWidth;
@@ -27,7 +26,6 @@ class Item {
     required this.regions,
     required this.enabled,
     required this.name,
-    required this.description,
     required this.imageHash,
     required this.imageFile,
     required this.imageWidth,

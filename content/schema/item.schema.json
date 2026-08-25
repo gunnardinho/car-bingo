@@ -34,7 +34,6 @@
     },
     "enabled": { "type": "boolean" },
     "name": { "$ref": "#/$defs/localizedRequired" },
-    "description": { "$ref": "#/$defs/localizedOptional" },
     "image": {
       "type": "object",
       "additionalProperties": false,
@@ -71,11 +70,6 @@
       "required": ["en"],
       "additionalProperties": false,
       "properties": { "en": { "type": "string", "minLength": 1 } },
-      "patternProperties": { "^[a-z]{2}(-[A-Z]{2})?$": { "type": "string", "minLength": 1 } }
-    },
-    "localizedOptional": {
-      "type": "object",
-      "additionalProperties": false,
       "patternProperties": { "^[a-z]{2}(-[A-Z]{2})?$": { "type": "string", "minLength": 1 } }
     }
   }

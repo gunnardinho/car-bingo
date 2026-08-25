@@ -54,7 +54,6 @@ class CatalogAssetLoader {
       regions: [for (final r in (i['regions'] as List? ?? const ['*'])) r as String],
       enabled: i['enabled'] as bool,
       name: _localized(i['name']),
-      description: _localized(i['description']),
       imageHash: image['hash'] as String,
       imageFile: image['file'] as String,
       imageWidth: image['width'] as int,

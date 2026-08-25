@@ -6,6 +6,7 @@
   "description": "Content pipeline for Car Bingo: validate item JSON, rasterize masters to WebP, and assemble the bundled catalog the Flutter app reads.",
   "scripts": {
     "seed": "node scripts/seed-items.mjs",
+    "import": "node scripts/import-sheet.mjs",
     "placeholders": "node scripts/make-placeholders.mjs",
     "validate": "node scripts/validate-catalog.mjs",
     "build": "node scripts/build-catalog.mjs",

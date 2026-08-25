@@ -13,10 +13,6 @@
     "en": "Red car",
     "nb": "Rød bil"
   },
-  "description": {
-    "en": "A small red passenger car.",
-    "nb": "En liten rød personbil."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

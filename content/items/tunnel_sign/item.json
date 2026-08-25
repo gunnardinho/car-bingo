@@ -13,10 +13,6 @@
     "en": "Tunnel",
     "nb": "Tunnel"
   },
-  "description": {
-    "en": "A road disappearing into a tunnel arch.",
-    "nb": "En vei som forsvinner inn i en tunnelåpning."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

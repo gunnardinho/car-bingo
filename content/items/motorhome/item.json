@@ -13,10 +13,6 @@
     "en": "Motorhome",
     "nb": "Bobil"
   },
-  "description": {
-    "en": "A boxy camper van / motorhome.",
-    "nb": "En firkantet bobil."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

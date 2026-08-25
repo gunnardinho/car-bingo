@@ -13,10 +13,6 @@
     "en": "Rainbow",
     "nb": "Regnbue"
   },
-  "description": {
-    "en": "A colorful arc across the sky.",
-    "nb": "En fargerik bue over himmelen."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

@@ -80,7 +80,6 @@ for (const [id, categoryId, subCategoryId, difficulty, weight, en, nb, den, dnb]
     regions: ['*'],
     enabled: true,
     name: { en, nb },
-    description: { en: den, nb: dnb },
     image: { aspect: '1:1', format: 'webp', px: 512 },
     license: {
       source: 'placeholder',

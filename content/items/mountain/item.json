@@ -13,10 +13,6 @@
     "en": "Mountain",
     "nb": "Fjell"
   },
-  "description": {
-    "en": "A snow-capped mountain peak.",
-    "nb": "En snødekt fjelltopp."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",

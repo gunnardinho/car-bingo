@@ -13,10 +13,6 @@
     "en": "Slippery road",
     "nb": "Glatt kjørebane"
   },
-  "description": {
-    "en": "A warning triangle with a car and skid marks.",
-    "nb": "Faretrekant med bil og skrensespor."
-  },
   "image": {
     "aspect": "1:1",
     "format": "webp",
